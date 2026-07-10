@@ -4,7 +4,7 @@
         <aside
             v-if="!isMobile"
             ref="sidebarRef"
-            class="border-r border-outline-gray-2 flex flex-col bg-surface-gray-1 relative flex-shrink-0"
+            class="border-e border-outline-gray-2 flex flex-col bg-surface-gray-1 relative flex-shrink-0"
             :style="{ width: `${sidebarWidth}px` }"
         >
             <SpaceTreePanel
@@ -22,7 +22,7 @@
                 @open-settings="openSettings"
             />
             <div
-                class="absolute top-0 right-0 w-1 h-full cursor-col-resize"
+                class="absolute top-0 end-0 w-1 h-full cursor-col-resize"
                 :class="sidebarResizing ? 'bg-surface-gray-4' : 'hover:bg-surface-gray-4'"
                 @mousedown="startResize"
             />

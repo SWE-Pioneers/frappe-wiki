@@ -2,7 +2,9 @@
 # See license.txt
 
 import frappe
+from frappe.translate import get_user_lang
 from frappe.utils import get_system_timezone
+from frappe.utils.jinja_globals import is_rtl
 
 no_cache = 1
 sitemap = 0
@@ -34,5 +36,7 @@ def get_boot():
 			"site_name": frappe.local.site,
 			"read_only_mode": frappe.flags.read_only,
 			"system_timezone": get_system_timezone(),
+			"lang": get_user_lang(),
+			"text_direction": "rtl" if is_rtl() else "ltr",
 		}
 	)

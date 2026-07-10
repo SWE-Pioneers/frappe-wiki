@@ -1,0 +1,1860 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: frappe\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+#. ai-translated; needs-native-review
+msgid "<head> HTML"
+msgstr "شيفرة <head> HTML"
+
+#. ai-translated; needs-native-review
+msgid "A short summary shown in search results and link previews"
+msgstr "ملخص قصير يظهر في نتائج البحث ومعاينات الروابط"
+
+#. ai-translated; needs-native-review
+msgid "Accept Contributions"
+msgstr "قبول المساهمات"
+
+#. ai-translated; needs-native-review
+msgid "Access"
+msgstr "الوصول"
+
+#. ai-translated; needs-native-review
+msgid "Access Denied"
+msgstr "تم رفض الوصول"
+
+#. ai-translated; needs-native-review
+msgid "Access control updated"
+msgstr "تم تحديث التحكم في الوصول"
+
+#. ai-translated; needs-native-review
+msgid "Add"
+msgstr "إضافة"
+
+#. ai-translated; needs-native-review
+msgid "Add External Link"
+msgstr "إضافة رابط خارجي"
+
+#. ai-translated; needs-native-review
+msgid "Add Group"
+msgstr "إضافة مجموعة"
+
+#. ai-translated; needs-native-review
+msgid "Add Page"
+msgstr "إضافة صفحة"
+
+#. ai-translated; needs-native-review
+msgid "All changes saved"
+msgstr "تم حفظ جميع التغييرات"
+
+#. ai-translated; needs-native-review
+msgid "All in review"
+msgstr "الكل قيد المراجعة"
+
+#. ai-translated; needs-native-review
+msgid "Another page with the route '{0}' already exists: {1}"
+msgstr "توجد بالفعل صفحة أخرى بالمسار '{0}': {1}"
+
+#. ai-translated; needs-native-review
+msgid "App Configuration"
+msgstr "إعدادات التطبيق"
+
+#. ai-translated; needs-native-review
+msgid "App ID"
+msgstr "معرّف التطبيق"
+
+#. ai-translated; needs-native-review
+msgid "App Public Link"
+msgstr "الرابط العام للتطبيق"
+
+#. ai-translated; needs-native-review
+msgid "Approve"
+msgstr "الموافقة"
+
+#. ai-translated; needs-native-review
+msgid "Approve & Merge"
+msgstr "الموافقة والدمج"
+
+#. ai-translated; needs-native-review
+msgid "Approved"
+msgstr "تمت الموافقة"
+
+#. ai-translated; needs-native-review
+msgid "Approved and ready to merge"
+msgstr "تمت الموافقة وجاهز للدمج"
+
+#. ai-translated; needs-native-review
+msgid "Approved this change request."
+msgstr "تمت الموافقة على طلب التغيير هذا."
+
+#. ai-translated; needs-native-review
+msgid "Approved! Ready to merge."
+msgstr "تمت الموافقة! جاهز للدمج."
+
+#. ai-translated; needs-native-review
+msgid "Are you sure you want to delete this"
+msgstr "هل أنت متأكد أنك تريد حذف هذا"
+
+#. ai-translated; needs-native-review
+msgid "Are you sure you want to submit your changes for review?"
+msgstr "هل أنت متأكد أنك تريد إرسال تغييراتك للمراجعة؟"
+
+#. ai-translated; needs-native-review
+msgid "Assign"
+msgstr "إسناد"
+
+#. ai-translated; needs-native-review
+msgid "Assign Reviewer"
+msgstr "إسناد مراجع"
+
+#. ai-translated; needs-native-review
+msgid "Assign reviewer"
+msgstr "إسناد مراجع"
+
+#. ai-translated; needs-native-review
+msgid "Assign this change request to a reviewer. They will be notified and it will appear in their \"Assigned to me\" list."
+msgstr "أسند طلب التغيير هذا إلى مراجع. سيتم إعلامه وسيظهر في قائمة \"المُسند إليّ\" الخاصة به."
+
+#. ai-translated; needs-native-review
+msgid "Assigned to me"
+msgstr "المُسند إليّ"
+
+#. ai-translated; needs-native-review
+msgid "Assignees"
+msgstr "المُسند إليهم"
+
+#. ai-translated; needs-native-review
+msgid "Author"
+msgstr "الكاتب"
+
+#. ai-translated; needs-native-review
+msgid "Auto Convert Image to WebP"
+msgstr "تحويل الصورة تلقائيا إلى WebP"
+
+#. ai-translated; needs-native-review
+msgid "Automatically convert uploaded PNG/JPEG images to WebP to reduce page size"
+msgstr "تحويل صور PNG/JPEG المرفوعة تلقائيا إلى WebP لتقليل حجم الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "Back"
+msgstr "رجوع"
+
+#. ai-translated; needs-native-review
+msgid "Back to Spaces"
+msgstr "العودة إلى المساحات"
+
+#. ai-translated; needs-native-review
+msgid "Beta"
+msgstr "تجريبي"
+
+#. ai-translated; needs-native-review
+msgid "Branch"
+msgstr "الفرع"
+
+#. ai-translated; needs-native-review
+msgid "Broken Link"
+msgstr "رابط معطّل"
+
+#. ai-translated; needs-native-review
+msgid "Bulk Update Routes"
+msgstr "تحديث المسارات بالجملة"
+
+#. ai-translated; needs-native-review
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. ai-translated; needs-native-review
+msgid "Cannot resolve conflicts for a finalized Change Request."
+msgstr "لا يمكن حل التعارضات لطلب تغيير مكتمل."
+
+#. ai-translated; needs-native-review
+msgid "Change Request"
+msgstr "طلب تغيير"
+
+#. ai-translated; needs-native-review
+msgid "Change Request Draft"
+msgstr "مسودة طلب تغيير"
+
+#. ai-translated; needs-native-review
+msgid "Change Requests"
+msgstr "طلبات التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Change Title"
+msgstr "تغيير العنوان"
+
+#. ai-translated; needs-native-review
+msgid "Change request approved"
+msgstr "تمت الموافقة على طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Change request archived"
+msgstr "تمت أرشفة طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Change request merged"
+msgstr "تم دمج طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Change request rejected"
+msgstr "تم رفض طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Change request submitted for review"
+msgstr "تم إرسال طلب التغيير للمراجعة"
+
+#. ai-translated; needs-native-review
+msgid "Change request withdrawn"
+msgstr "تم سحب طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Change requests assigned to you for review will appear here."
+msgstr "ستظهر هنا طلبات التغيير المُسندة إليك للمراجعة."
+
+#. ai-translated; needs-native-review
+msgid "Change the base route for this space and all its pages"
+msgstr "تغيير المسار الأساسي لهذه المساحة وجميع صفحاتها"
+
+#. ai-translated; needs-native-review
+msgid "Changes"
+msgstr "التغييرات"
+
+#. ai-translated; needs-native-review
+msgid "Changes Requested"
+msgstr "طُلبت تغييرات"
+
+#. ai-translated; needs-native-review
+msgid "Changes were requested on your change request “{0}”."
+msgstr "طُلبت تغييرات على طلب التغيير الخاص بك “{0}”."
+
+#. ai-translated; needs-native-review
+msgid "Choose a page from the sidebar to view and edit, or create a new page to get started."
+msgstr "اختر صفحة من الشريط الجانبي لعرضها وتعديلها، أو أنشئ صفحة جديدة للبدء."
+
+#. ai-translated; needs-native-review
+msgid "Clear search"
+msgstr "مسح البحث"
+
+#. ai-translated; needs-native-review
+msgid "Client ID"
+msgstr "معرّف العميل"
+
+#. ai-translated; needs-native-review
+msgid "Client Secret"
+msgstr "سر العميل"
+
+#. ai-translated; needs-native-review
+msgid "Clone"
+msgstr "استنساخ"
+
+#. ai-translated; needs-native-review
+msgid "Clone Space"
+msgstr "استنساخ المساحة"
+
+#. ai-translated; needs-native-review
+msgid "Clone Wiki Space"
+msgstr "استنساخ مساحة ويكي"
+
+#. ai-translated; needs-native-review
+msgid "Cloning started in background"
+msgstr "بدأ الاستنساخ في الخلفية"
+
+#. ai-translated; needs-native-review
+msgid "Cloning started in background."
+msgstr "بدأ الاستنساخ في الخلفية."
+
+#. ai-translated; needs-native-review
+msgid "Close"
+msgstr "إغلاق"
+
+#. ai-translated; needs-native-review
+msgid "Configuration (.wiki.json)"
+msgstr "الإعدادات (.wiki.json)"
+
+#. ai-translated; needs-native-review
+msgid "Configuration saved"
+msgstr "تم حفظ الإعدادات"
+
+#. ai-translated; needs-native-review
+msgid "Configure a GitHub App so Wiki Spaces can sync from GitHub repositories, including private ones. Access tokens are minted on demand from the App private key — no per-space secrets are stored."
+msgstr "اضبط تطبيق GitHub حتى تتمكن مساحات ويكي من المزامنة من مستودعات GitHub، بما في ذلك الخاصة. تُنشأ رموز الوصول عند الطلب من المفتاح الخاص للتطبيق — ولا تُخزَّن أسرار لكل مساحة."
+
+#. ai-translated; needs-native-review
+msgid "Configured"
+msgstr "مضبوط"
+
+#. ai-translated; needs-native-review
+msgid "Configured — paste a new key to replace"
+msgstr "مضبوط — الصق مفتاحا جديدا للاستبدال"
+
+#. ai-translated; needs-native-review
+msgid "Conflict is already resolved."
+msgstr "تم حل التعارض بالفعل."
+
+#. ai-translated; needs-native-review
+msgid "Conflicts"
+msgstr "التعارضات"
+
+#. ai-translated; needs-native-review
+msgid "Conflicts resolved and change request merged"
+msgstr "تم حل التعارضات ودمج طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Connect GitHub"
+msgstr "ربط GitHub"
+
+#. ai-translated; needs-native-review
+msgid "Connect your GitHub account to pick a repository (private repos supported)."
+msgstr "اربط حساب GitHub الخاص بك لاختيار مستودع (المستودعات الخاصة مدعومة)."
+
+#. ai-translated; needs-native-review
+msgid "Connecting to GitHub…"
+msgstr "جارٍ الاتصال بـ GitHub…"
+
+#. ai-translated; needs-native-review
+msgid "Content or metadata updated"
+msgstr "تم تحديث المحتوى أو البيانات الوصفية"
+
+#. ai-translated; needs-native-review
+msgid "Contributions disabled"
+msgstr "تم تعطيل المساهمات"
+
+#. ai-translated; needs-native-review
+msgid "Contributions enabled"
+msgstr "تم تمكين المساهمات"
+
+#. ai-translated; needs-native-review
+msgid "Copy webhook URL"
+msgstr "نسخ رابط الويب هوك"
+
+#. ai-translated; needs-native-review
+msgid "Could not copy URL"
+msgstr "تعذّر نسخ الرابط"
+
+#. ai-translated; needs-native-review
+msgid "Could not reload from server"
+msgstr "تعذّر إعادة التحميل من الخادم"
+
+#. ai-translated; needs-native-review
+msgid "Could not start sync"
+msgstr "تعذّر بدء المزامنة"
+
+#. ai-translated; needs-native-review
+msgid "Create"
+msgstr "إنشاء"
+
+#. ai-translated; needs-native-review
+msgid "Create First Page"
+msgstr "إنشاء أول صفحة"
+
+#. ai-translated; needs-native-review
+msgid "Create GitHub App"
+msgstr "إنشاء تطبيق GitHub"
+
+#. ai-translated; needs-native-review
+msgid "Create New Group"
+msgstr "إنشاء مجموعة جديدة"
+
+#. ai-translated; needs-native-review
+msgid "Create New Page"
+msgstr "إنشاء صفحة جديدة"
+
+#. ai-translated; needs-native-review
+msgid "Create Wiki Space"
+msgstr "إنشاء مساحة ويكي"
+
+#. ai-translated; needs-native-review
+msgid "Create a new space with the same structure"
+msgstr "إنشاء مساحة جديدة بنفس البنية"
+
+#. ai-translated; needs-native-review
+msgid "Create your first page to get started"
+msgstr "أنشئ أول صفحة لك للبدء"
+
+#. ai-translated; needs-native-review
+msgid "Create your first wiki space to get started"
+msgstr "أنشئ أول مساحة ويكي لك للبدء"
+
+#. ai-translated; needs-native-review
+msgid "Current"
+msgstr "الحالي"
+
+#. ai-translated; needs-native-review
+msgid "Current Base Route"
+msgstr "المسار الأساسي الحالي"
+
+#. ai-translated; needs-native-review
+msgid "Danger"
+msgstr "خطر"
+
+#. ai-translated; needs-native-review
+msgid "Delete"
+msgstr "حذف"
+
+#. ai-translated; needs-native-review
+msgid "Delete Draft"
+msgstr "حذف المسودة"
+
+#. ai-translated; needs-native-review
+msgid "Deleted"
+msgstr "تم الحذف"
+
+#. ai-translated; needs-native-review
+msgid "Diff"
+msgstr "الفروق"
+
+#. ai-translated; needs-native-review
+msgid "Discard Changes"
+msgstr "تجاهل التغييرات"
+
+#. ai-translated; needs-native-review
+msgid "Discard local failed changes and adopt server state"
+msgstr "تجاهل التغييرات المحلية الفاشلة واعتماد حالة الخادم"
+
+#. ai-translated; needs-native-review
+msgid "Docs folder"
+msgstr "مجلد المستندات"
+
+#. ai-translated; needs-native-review
+msgid "Document not found in change request"
+msgstr "المستند غير موجود في طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Draft"
+msgstr "مسودة"
+
+#. ai-translated; needs-native-review
+msgid "Draft not found"
+msgstr "المسودة غير موجودة"
+
+#. ai-translated; needs-native-review
+msgid "Each operation must be an object"
+msgstr "يجب أن تكون كل عملية كائنا"
+
+#. ai-translated; needs-native-review
+msgid "Edit External Link"
+msgstr "تعديل الرابط الخارجي"
+
+#. ai-translated; needs-native-review
+msgid "Edit Route"
+msgstr "تعديل المسار"
+
+#. ai-translated; needs-native-review
+msgid "Edit on GitHub"
+msgstr "تعديل على GitHub"
+
+#. ai-translated; needs-native-review
+msgid "Enable Feedback"
+msgstr "تمكين الملاحظات"
+
+#. ai-translated; needs-native-review
+msgid "Enable Feedback Collection"
+msgstr "تمكين جمع الملاحظات"
+
+#. ai-translated; needs-native-review
+msgid "Enable Table of Contents"
+msgstr "تمكين جدول المحتويات"
+
+#. ai-translated; needs-native-review
+msgid "Enter client secret"
+msgstr "أدخل سر العميل"
+
+#. ai-translated; needs-native-review
+msgid "Enter group name"
+msgstr "أدخل اسم المجموعة"
+
+#. ai-translated; needs-native-review
+msgid "Enter link title"
+msgstr "أدخل عنوان الرابط"
+
+#. ai-translated; needs-native-review
+msgid "Enter new route (without leading slash)"
+msgstr "أدخل مسارا جديدا (بدون شرطة مائلة في البداية)"
+
+#. ai-translated; needs-native-review
+msgid "Enter page title"
+msgstr "أدخل عنوان الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "Enter the new base route (without leading slash)"
+msgstr "أدخل المسار الأساسي الجديد (بدون شرطة مائلة في البداية)"
+
+#. ai-translated; needs-native-review
+msgid "Enter the reason for rejection..."
+msgstr "أدخل سبب الرفض..."
+
+#. ai-translated; needs-native-review
+msgid "Enter webhook secret"
+msgstr "أدخل سر الويب هوك"
+
+#. ai-translated; needs-native-review
+msgid "Enter your feedback..."
+msgstr "أدخل ملاحظاتك..."
+
+#. ai-translated; needs-native-review
+msgid "Error approving change request"
+msgstr "خطأ في الموافقة على طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Error archiving change request"
+msgstr "خطأ في أرشفة طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Error assigning reviewer"
+msgstr "خطأ في إسناد المراجع"
+
+#. ai-translated; needs-native-review
+msgid "Error creating draft"
+msgstr "خطأ في إنشاء المسودة"
+
+#. ai-translated; needs-native-review
+msgid "Error deleting draft"
+msgstr "خطأ في حذف المسودة"
+
+#. ai-translated; needs-native-review
+msgid "Error loading conflicts"
+msgstr "خطأ في تحميل التعارضات"
+
+#. ai-translated; needs-native-review
+msgid "Error loading diff"
+msgstr "خطأ في تحميل الفروق"
+
+#. ai-translated; needs-native-review
+msgid "Error merging change request"
+msgstr "خطأ في دمج طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Error rejecting change request"
+msgstr "خطأ في رفض طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Error requesting changes"
+msgstr "خطأ في طلب التغييرات"
+
+#. ai-translated; needs-native-review
+msgid "Error resolving conflicts"
+msgstr "خطأ في حل التعارضات"
+
+#. ai-translated; needs-native-review
+msgid "Error saving draft"
+msgstr "خطأ في حفظ المسودة"
+
+#. ai-translated; needs-native-review
+msgid "Error saving page settings"
+msgstr "خطأ في حفظ إعدادات الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "Error starting clone"
+msgstr "خطأ في بدء الاستنساخ"
+
+#. ai-translated; needs-native-review
+msgid "Error submitting for review"
+msgstr "خطأ في الإرسال للمراجعة"
+
+#. ai-translated; needs-native-review
+msgid "Error updating external link"
+msgstr "خطأ في تحديث الرابط الخارجي"
+
+#. ai-translated; needs-native-review
+msgid "Error updating publish status"
+msgstr "خطأ في تحديث حالة النشر"
+
+#. ai-translated; needs-native-review
+msgid "Error updating route"
+msgstr "خطأ في تحديث المسار"
+
+#. ai-translated; needs-native-review
+msgid "Error updating title"
+msgstr "خطأ في تحديث العنوان"
+
+#. ai-translated; needs-native-review
+msgid "Error withdrawing change request"
+msgstr "خطأ في سحب طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "External Link"
+msgstr "رابط خارجي"
+
+#. ai-translated; needs-native-review
+msgid "Failed to save configuration"
+msgstr "فشل حفظ الإعدادات"
+
+#. ai-translated; needs-native-review
+msgid "Failed to save secrets"
+msgstr "فشل حفظ الأسرار"
+
+#. ai-translated; needs-native-review
+msgid "Failed to update access control"
+msgstr "فشل تحديث التحكم في الوصول"
+
+#. ai-translated; needs-native-review
+msgid "Failed to update contributions setting"
+msgstr "فشل تحديث إعداد المساهمات"
+
+#. ai-translated; needs-native-review
+msgid "Failed to upload image"
+msgstr "فشل رفع الصورة"
+
+#. ai-translated; needs-native-review
+msgid "Feedback"
+msgstr "الملاحظات"
+
+#. ai-translated; needs-native-review
+msgid "Feedback Submission Limit"
+msgstr "حد إرسال الملاحظات"
+
+#. ai-translated; needs-native-review
+msgid "Folder in the repo to sync. Supports nested paths like docs/guide."
+msgstr "المجلد في المستودع المراد مزامنته. يدعم المسارات المتداخلة مثل docs/guide."
+
+#. ai-translated; needs-native-review
+msgid "Frappe Wiki"
+msgstr "Frappe Wiki"
+
+#. ai-translated; needs-native-review
+msgid "General"
+msgstr "عام"
+
+#. ai-translated; needs-native-review
+msgid "Git Sync cannot be toggled after a space is created."
+msgstr "لا يمكن تبديل مزامنة Git بعد إنشاء المساحة."
+
+#. ai-translated; needs-native-review
+msgid "GitHub Account"
+msgstr "حساب GitHub"
+
+#. ai-translated; needs-native-review
+msgid "GitHub App creation failed: {0}"
+msgstr "فشل إنشاء تطبيق GitHub: {0}"
+
+#. ai-translated; needs-native-review
+msgid "GitHub App is not configured in Wiki Settings."
+msgstr "تطبيق GitHub غير مضبوط في إعدادات ويكي."
+
+#. ai-translated; needs-native-review
+msgid "GitHub Sync"
+msgstr "مزامنة GitHub"
+
+#. ai-translated; needs-native-review
+msgid "GitHub account is not connected."
+msgstr "حساب GitHub غير مرتبط."
+
+#. ai-translated; needs-native-review
+msgid "GitHub authorization failed: {0}"
+msgstr "فشل تفويض GitHub: {0}"
+
+#. ai-translated; needs-native-review
+msgid "GitHub did not return an access token: {0}"
+msgstr "لم يُرجع GitHub رمز وصول: {0}"
+
+#. ai-translated; needs-native-review
+msgid "Group"
+msgstr "مجموعة"
+
+#. ai-translated; needs-native-review
+msgid "Groups organize pages but have no content."
+msgstr "المجموعات تنظّم الصفحات لكن ليس لها محتوى."
+
+#. ai-translated; needs-native-review
+msgid "Has Draft Changes"
+msgstr "به تغييرات مسودة"
+
+#. ai-translated; needs-native-review
+msgid "Header & Robots"
+msgstr "الترويسة و Robots"
+
+#. ai-translated; needs-native-review
+msgid "Hourly rate limit on feedback submissions"
+msgstr "الحد الأقصى لعدد إرسالات الملاحظات في الساعة"
+
+#. ai-translated; needs-native-review
+msgid "In Review"
+msgstr "قيد المراجعة"
+
+#. ai-translated; needs-native-review
+msgid "Include images?"
+msgstr "تضمين الصور؟"
+
+#. ai-translated; needs-native-review
+msgid "Include internal links?"
+msgstr "تضمين الروابط الداخلية؟"
+
+#. ai-translated; needs-native-review
+msgid "Injected into the <head> of all public wiki pages"
+msgstr "يُدرج في <head> جميع صفحات الويكي العامة"
+
+#. ai-translated; needs-native-review
+msgid "Install GitHub App"
+msgstr "تثبيت تطبيق GitHub"
+
+#. ai-translated; needs-native-review
+msgid "Invalid or expired GitHub App creation. Please try again."
+msgstr "إنشاء تطبيق GitHub غير صالح أو منتهي الصلاحية. يرجى المحاولة مرة أخرى."
+
+#. ai-translated; needs-native-review
+msgid "Invalid or expired GitHub authorization. Please try connecting again."
+msgstr "تفويض GitHub غير صالح أو منتهي الصلاحية. يرجى محاولة الربط مرة أخرى."
+
+#. ai-translated; needs-native-review
+msgid "Invalid webhook signature."
+msgstr "توقيع الويب هوك غير صالح."
+
+#. ai-translated; needs-native-review
+msgid "Invalid {0}: {1}"
+msgstr "{0} غير صالح: {1}"
+
+#. ai-translated; needs-native-review
+msgid "Keep Main"
+msgstr "الإبقاء على النسخة الرئيسية"
+
+#. ai-translated; needs-native-review
+msgid "Keep Your Changes"
+msgstr "الإبقاء على تغييراتك"
+
+#. ai-translated; needs-native-review
+msgid "Last Modified"
+msgstr "آخر تعديل"
+
+#. ai-translated; needs-native-review
+msgid "Last Synced"
+msgstr "آخر مزامنة"
+
+#. ai-translated; needs-native-review
+msgid "Last Updated"
+msgstr "آخر تحديث"
+
+#. ai-translated; needs-native-review
+msgid "Leave empty to use the page title"
+msgstr "اتركه فارغا لاستخدام عنوان الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "Let readers propose edits via change requests. Users with write access can always edit."
+msgstr "اسمح للقرّاء باقتراح تعديلات عبر طلبات التغيير. يمكن دائما للمستخدمين الذين لديهم صلاحية الكتابة التعديل."
+
+#. ai-translated; needs-native-review
+msgid "Load more"
+msgstr "تحميل المزيد"
+
+#. ai-translated; needs-native-review
+msgid "Load more…"
+msgstr "تحميل المزيد…"
+
+#. ai-translated; needs-native-review
+msgid "Loading repositories…"
+msgstr "جارٍ تحميل المستودعات…"
+
+#. ai-translated; needs-native-review
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+#. ai-translated; needs-native-review
+msgid "Log out"
+msgstr "تسجيل الخروج"
+
+#. ai-translated; needs-native-review
+msgid "Make this wiki space publicly accessible"
+msgstr "اجعل مساحة الويكي هذه متاحة للعموم"
+
+#. ai-translated; needs-native-review
+msgid "Menu"
+msgstr "القائمة"
+
+#. ai-translated; needs-native-review
+msgid "Merge"
+msgstr "دمج"
+
+#. ai-translated; needs-native-review
+msgid "Merge Conflicts"
+msgstr "تعارضات الدمج"
+
+#. ai-translated; needs-native-review
+msgid "Merge conflict — resolve it to continue"
+msgstr "تعارض دمج — قم بحله للمتابعة"
+
+#. ai-translated; needs-native-review
+msgid "Merge conflicts detected"
+msgstr "تم اكتشاف تعارضات دمج"
+
+#. ai-translated; needs-native-review
+msgid "Merged"
+msgstr "تم الدمج"
+
+#. ai-translated; needs-native-review
+msgid "Meta Description"
+msgstr "الوصف التعريفي"
+
+#. ai-translated; needs-native-review
+msgid "Meta Image"
+msgstr "الصورة التعريفية"
+
+#. ai-translated; needs-native-review
+msgid "Meta Title"
+msgstr "العنوان التعريفي"
+
+#. ai-translated; needs-native-review
+msgid "Migrate to Version 3"
+msgstr "الترحيل إلى الإصدار 3"
+
+#. ai-translated; needs-native-review
+msgid "Migration completed successfully."
+msgstr "اكتمل الترحيل بنجاح."
+
+#. ai-translated; needs-native-review
+msgid "Modified"
+msgstr "معدّل"
+
+#. ai-translated; needs-native-review
+msgid "More actions"
+msgstr "المزيد من الإجراءات"
+
+#. ai-translated; needs-native-review
+msgid "My Change Requests"
+msgstr "طلبات التغيير الخاصة بي"
+
+#. ai-translated; needs-native-review
+msgid "My Wiki Space"
+msgstr "مساحة الويكي الخاصة بي"
+
+#. ai-translated; needs-native-review
+msgid "Name"
+msgstr "الاسم"
+
+#. ai-translated; needs-native-review
+msgid "Name is required"
+msgstr "الاسم مطلوب"
+
+#. ai-translated; needs-native-review
+msgid "Never"
+msgstr "أبدا"
+
+#. ai-translated; needs-native-review
+msgid "New"
+msgstr "جديد"
+
+#. ai-translated; needs-native-review
+msgid "New Base Route"
+msgstr "المسار الأساسي الجديد"
+
+#. ai-translated; needs-native-review
+msgid "New Group"
+msgstr "مجموعة جديدة"
+
+#. ai-translated; needs-native-review
+msgid "New Page"
+msgstr "صفحة جديدة"
+
+#. ai-translated; needs-native-review
+msgid "New Space"
+msgstr "مساحة جديدة"
+
+#. ai-translated; needs-native-review
+msgid "New Space Route"
+msgstr "مسار المساحة الجديد"
+
+#. ai-translated; needs-native-review
+msgid "New external link added"
+msgstr "تمت إضافة رابط خارجي جديد"
+
+#. ai-translated; needs-native-review
+msgid "New group to be created"
+msgstr "مجموعة جديدة سيتم إنشاؤها"
+
+#. ai-translated; needs-native-review
+msgid "New page"
+msgstr "صفحة جديدة"
+
+#. ai-translated; needs-native-review
+msgid "New page to be created"
+msgstr "صفحة جديدة سيتم إنشاؤها"
+
+#. ai-translated; needs-native-review
+msgid "New route is the same as current route"
+msgstr "المسار الجديد مطابق للمسار الحالي"
+
+#. ai-translated; needs-native-review
+msgid "No .wiki.json in the repo — the page tree is inferred from the docs folder."
+msgstr "لا يوجد ملف .wiki.json في المستودع — تُستنتج شجرة الصفحات من مجلد المستندات."
+
+#. ai-translated; needs-native-review
+msgid "No Change Requests"
+msgstr "لا توجد طلبات تغيير"
+
+#. ai-translated; needs-native-review
+msgid "No Wiki Spaces"
+msgstr "لا توجد مساحات ويكي"
+
+#. ai-translated; needs-native-review
+msgid "No active change request"
+msgstr "لا يوجد طلب تغيير نشط"
+
+#. ai-translated; needs-native-review
+msgid "No change requests in review"
+msgstr "لا توجد طلبات تغيير قيد المراجعة"
+
+#. ai-translated; needs-native-review
+msgid "No changes"
+msgstr "لا توجد تغييرات"
+
+#. ai-translated; needs-native-review
+msgid "No changes in this change request."
+msgstr "لا توجد تغييرات في طلب التغيير هذا."
+
+#. ai-translated; needs-native-review
+msgid "No description set"
+msgstr "لم يُعيَّن وصف"
+
+#. ai-translated; needs-native-review
+msgid "No matches"
+msgstr "لا توجد تطابقات"
+
+#. ai-translated; needs-native-review
+msgid "No pages have synced from the repository yet"
+msgstr "لم تتم مزامنة أي صفحات من المستودع بعد"
+
+#. ai-translated; needs-native-review
+msgid "No pages or groups match \"{0}\""
+msgstr "لا توجد صفحات أو مجموعات تطابق \"{0}\""
+
+#. ai-translated; needs-native-review
+msgid "No pages yet"
+msgstr "لا توجد صفحات بعد"
+
+#. ai-translated; needs-native-review
+msgid "No pending changes"
+msgstr "لا توجد تغييرات معلّقة"
+
+#. ai-translated; needs-native-review
+msgid "No published version yet."
+msgstr "لا يوجد إصدار منشور بعد."
+
+#. ai-translated; needs-native-review
+msgid "No repository configured"
+msgstr "لم يُضبط أي مستودع"
+
+#. ai-translated; needs-native-review
+msgid "No results found for"
+msgstr "لا توجد نتائج لـ"
+
+#. ai-translated; needs-native-review
+msgid "No roles configured (open to all logged-in users)."
+msgstr "لم تُضبط أي أدوار (متاح لجميع المستخدمين المسجلين)."
+
+#. ai-translated; needs-native-review
+msgid "No roles found"
+msgstr "لم يُعثر على أدوار"
+
+#. ai-translated; needs-native-review
+msgid "No spaces found"
+msgstr "لم يُعثر على مساحات"
+
+#. ai-translated; needs-native-review
+msgid "No sync runs yet"
+msgstr "لا توجد عمليات مزامنة بعد"
+
+#. ai-translated; needs-native-review
+msgid "No wiki spaces available"
+msgstr "لا توجد مساحات ويكي متاحة"
+
+#. ai-translated; needs-native-review
+msgid "No wiki spaces matched your search"
+msgstr "لا توجد مساحات ويكي تطابق بحثك"
+
+#. ai-translated; needs-native-review
+msgid "Not Published"
+msgstr "غير منشور"
+
+#. ai-translated; needs-native-review
+msgid "Not permitted to configure the GitHub App."
+msgstr "غير مسموح بضبط تطبيق GitHub."
+
+#. ai-translated; needs-native-review
+msgid "Not permitted to read Wiki Settings."
+msgstr "غير مسموح بقراءة إعدادات ويكي."
+
+#. ai-translated; needs-native-review
+msgid "Not set"
+msgstr "غير محدد"
+
+#. ai-translated; needs-native-review
+msgid "Nothing assigned to you"
+msgstr "لا شيء مُسند إليك"
+
+#. ai-translated; needs-native-review
+msgid "Only space admins can change access control."
+msgstr "يمكن لمشرفي المساحة فقط تغيير التحكم في الوصول."
+
+#. ai-translated; needs-native-review
+msgid "Only the author can withdraw this change request."
+msgstr "يمكن للكاتب فقط سحب طلب التغيير هذا."
+
+#. ai-translated; needs-native-review
+msgid "Operation is missing 'type'"
+msgstr "العملية تفتقد 'type'"
+
+#. ai-translated; needs-native-review
+msgid "Order updated"
+msgstr "تم تحديث الترتيب"
+
+#. ai-translated; needs-native-review
+msgid "PEM-encoded private key generated for the GitHub App"
+msgstr "مفتاح خاص مُرمَّز بصيغة PEM تم إنشاؤه لتطبيق GitHub"
+
+#. ai-translated; needs-native-review
+msgid "Page Settings"
+msgstr "إعدادات الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
+
+#. ai-translated; needs-native-review
+msgid "Page settings"
+msgstr "إعدادات الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "Page settings saved"
+msgstr "تم حفظ إعدادات الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "Page title"
+msgstr "عنوان الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "Pages"
+msgstr "الصفحات"
+
+#. ai-translated; needs-native-review
+msgid "Paste PEM private key"
+msgstr "الصق المفتاح الخاص بصيغة PEM"
+
+#. ai-translated; needs-native-review
+msgid "Pending Changes"
+msgstr "التغييرات المعلّقة"
+
+#. ai-translated; needs-native-review
+msgid "Permissions"
+msgstr "الصلاحيات"
+
+#. ai-translated; needs-native-review
+msgid "Please contact your administrator to request access."
+msgstr "يرجى التواصل مع المسؤول لطلب الوصول."
+
+#. ai-translated; needs-native-review
+msgid "Please log in to connect your GitHub account."
+msgstr "يرجى تسجيل الدخول لربط حساب GitHub الخاص بك."
+
+#. ai-translated; needs-native-review
+msgid "Please log in to create a GitHub App."
+msgstr "يرجى تسجيل الدخول لإنشاء تطبيق GitHub."
+
+#. ai-translated; needs-native-review
+msgid "Please pick a GitHub repository"
+msgstr "يرجى اختيار مستودع GitHub"
+
+#. ai-translated; needs-native-review
+msgid "Please provide a reason"
+msgstr "يرجى تقديم سبب"
+
+#. ai-translated; needs-native-review
+msgid "Please provide a reason for rejecting this change request."
+msgstr "يرجى تقديم سبب لرفض طلب التغيير هذا."
+
+#. ai-translated; needs-native-review
+msgid "Please provide feedback"
+msgstr "يرجى تقديم ملاحظات"
+
+#. ai-translated; needs-native-review
+msgid "Please provide feedback explaining what needs to change."
+msgstr "يرجى تقديم ملاحظات توضّح ما يحتاج إلى تغيير."
+
+#. ai-translated; needs-native-review
+msgid "Please provide feedback explaining what needs to change. This is sent back to the author."
+msgstr "يرجى تقديم ملاحظات توضّح ما يحتاج إلى تغيير. تُرسَل هذه إلى الكاتب."
+
+#. ai-translated; needs-native-review
+msgid "Please review the feedback and update your changes"
+msgstr "يرجى مراجعة الملاحظات وتحديث تغييراتك"
+
+#. ai-translated; needs-native-review
+msgid "Please wait for reordering to finish before merging"
+msgstr "يرجى الانتظار حتى انتهاء إعادة الترتيب قبل الدمج"
+
+#. ai-translated; needs-native-review
+msgid "Position"
+msgstr "الموضع"
+
+#. ai-translated; needs-native-review
+msgid "Preview"
+msgstr "معاينة"
+
+#. ai-translated; needs-native-review
+msgid "Private Key"
+msgstr "المفتاح الخاص"
+
+#. ai-translated; needs-native-review
+msgid "Proposed"
+msgstr "مقترح"
+
+#. ai-translated; needs-native-review
+msgid "Public installation link, e.g. https://github.com/apps/your-app/installations/new"
+msgstr "رابط التثبيت العام، مثال https://github.com/apps/your-app/installations/new"
+
+#. ai-translated; needs-native-review
+msgid "Publish"
+msgstr "نشر"
+
+#. ai-translated; needs-native-review
+msgid "Published"
+msgstr "منشور"
+
+#. ai-translated; needs-native-review
+msgid "Pulling the latest pages from GitHub. This will only take a moment."
+msgstr "جارٍ جلب أحدث الصفحات من GitHub. لن يستغرق هذا سوى لحظة."
+
+#. ai-translated; needs-native-review
+msgid "Pushes to the repository sync automatically via this webhook URL:"
+msgstr "تتم مزامنة الدفعات إلى المستودع تلقائيا عبر رابط الويب هوك هذا:"
+
+#. ai-translated; needs-native-review
+msgid "Readable by all logged-in users if no roles are set. Add the Guest role for public/anonymous access."
+msgstr "قابل للقراءة من جميع المستخدمين المسجلين إذا لم تُضبط أي أدوار. أضف دور Guest للوصول العام/المجهول."
+
+#. ai-translated; needs-native-review
+msgid "Real-time Sync"
+msgstr "مزامنة فورية"
+
+#. ai-translated; needs-native-review
+msgid "Reason"
+msgstr "السبب"
+
+#. ai-translated; needs-native-review
+msgid "Recommended size: 1200×630px"
+msgstr "الحجم المُوصى به: 1200×630 بكسل"
+
+#. ai-translated; needs-native-review
+msgid "Recommended: 150-160 characters ({0} so far)"
+msgstr "المُوصى به: 150-160 حرفا ({0} حتى الآن)"
+
+#. ai-translated; needs-native-review
+msgid "Reject"
+msgstr "رفض"
+
+#. ai-translated; needs-native-review
+msgid "Reject Change Request"
+msgstr "رفض طلب التغيير"
+
+#. ai-translated; needs-native-review
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. ai-translated; needs-native-review
+msgid "Rejected this change request: {0}"
+msgstr "تم رفض طلب التغيير هذا: {0}"
+
+#. ai-translated; needs-native-review
+msgid "Rejecting is final — this change request cannot be merged. Please explain why it is being rejected."
+msgstr "الرفض نهائي — لا يمكن دمج طلب التغيير هذا. يرجى توضيح سبب رفضه."
+
+#. ai-translated; needs-native-review
+msgid "Reload latest"
+msgstr "إعادة تحميل الأحدث"
+
+#. ai-translated; needs-native-review
+msgid "Reload latest before merging"
+msgstr "أعد تحميل الأحدث قبل الدمج"
+
+#. ai-translated; needs-native-review
+msgid "Reload latest before submitting"
+msgstr "أعد تحميل الأحدث قبل الإرسال"
+
+#. ai-translated; needs-native-review
+msgid "Reload latest before {0}"
+msgstr "أعد تحميل الأحدث قبل {0}"
+
+#. ai-translated; needs-native-review
+msgid "Remove"
+msgstr "إزالة"
+
+#. ai-translated; needs-native-review
+msgid "Rename"
+msgstr "إعادة تسمية"
+
+#. ai-translated; needs-native-review
+msgid "Rename Group"
+msgstr "إعادة تسمية المجموعة"
+
+#. ai-translated; needs-native-review
+msgid "Reordered"
+msgstr "تمت إعادة الترتيب"
+
+#. ai-translated; needs-native-review
+msgid "Replace"
+msgstr "استبدال"
+
+#. ai-translated; needs-native-review
+msgid "Repository"
+msgstr "المستودع"
+
+#. ai-translated; needs-native-review
+msgid "Repository and branch are required for git sync."
+msgstr "المستودع والفرع مطلوبان لمزامنة git."
+
+#. ai-translated; needs-native-review
+msgid "Repository tree for {0} is too large (>100,000 entries) and was truncated by GitHub."
+msgstr "شجرة المستودع لـ {0} كبيرة جدا (>100,000 إدخال) وتم اقتطاعها بواسطة GitHub."
+
+#. ai-translated; needs-native-review
+msgid "Request Changes"
+msgstr "طلب تغييرات"
+
+#. ai-translated; needs-native-review
+msgid "Requested changes"
+msgstr "تم طلب تغييرات"
+
+#. ai-translated; needs-native-review
+msgid "Requested changes: {0}"
+msgstr "التغييرات المطلوبة: {0}"
+
+#. ai-translated; needs-native-review
+msgid "Resolution must be 'ours' or 'theirs'."
+msgstr "يجب أن يكون الحل 'ours' أو 'theirs'."
+
+#. ai-translated; needs-native-review
+msgid "Resolve & Merge"
+msgstr "الحل والدمج"
+
+#. ai-translated; needs-native-review
+msgid "Resolve failed changes before merging"
+msgstr "قم بحل التغييرات الفاشلة قبل الدمج"
+
+#. ai-translated; needs-native-review
+msgid "Resolve failed changes before submitting"
+msgstr "قم بحل التغييرات الفاشلة قبل الإرسال"
+
+#. ai-translated; needs-native-review
+msgid "Resolve failed changes before {0}"
+msgstr "قم بحل التغييرات الفاشلة قبل {0}"
+
+#. ai-translated; needs-native-review
+msgid "Reviewer assigned"
+msgstr "تم إسناد المراجع"
+
+#. ai-translated; needs-native-review
+msgid "Role"
+msgstr "الدور"
+
+#. ai-translated; needs-native-review
+msgid "Route"
+msgstr "المسار"
+
+#. ai-translated; needs-native-review
+msgid "Route '{0}' is already used by another Wiki Space"
+msgstr "المسار '{0}' مستخدم بالفعل من مساحة ويكي أخرى"
+
+#. ai-translated; needs-native-review
+msgid "Route cannot be empty"
+msgstr "لا يمكن أن يكون المسار فارغا"
+
+#. ai-translated; needs-native-review
+msgid "Route is required."
+msgstr "المسار مطلوب."
+
+#. ai-translated; needs-native-review
+msgid "Routes Updated"
+msgstr "تم تحديث المسارات"
+
+#. ai-translated; needs-native-review
+msgid "Save"
+msgstr "حفظ"
+
+#. ai-translated; needs-native-review
+msgid "Save Delete Draft"
+msgstr "حفظ حذف المسودة"
+
+#. ai-translated; needs-native-review
+msgid "Save Secrets"
+msgstr "حفظ الأسرار"
+
+#. ai-translated; needs-native-review
+msgid "Save your changes before merging"
+msgstr "احفظ تغييراتك قبل الدمج"
+
+#. ai-translated; needs-native-review
+msgid "Save your changes before submitting"
+msgstr "احفظ تغييراتك قبل الإرسال"
+
+#. ai-translated; needs-native-review
+msgid "Save your changes before {0}"
+msgstr "احفظ تغييراتك قبل {0}"
+
+#. ai-translated; needs-native-review
+msgid "Saving…"
+msgstr "جارٍ الحفظ…"
+
+#. ai-translated; needs-native-review
+msgid "Search documentation..."
+msgstr "ابحث في المستندات..."
+
+#. ai-translated; needs-native-review
+msgid "Search pages..."
+msgstr "ابحث في الصفحات..."
+
+#. ai-translated; needs-native-review
+msgid "Search people..."
+msgstr "ابحث عن أشخاص..."
+
+#. ai-translated; needs-native-review
+msgid "Search repositories…"
+msgstr "ابحث في المستودعات…"
+
+#. ai-translated; needs-native-review
+msgid "Search role to add"
+msgstr "ابحث عن دور لإضافته"
+
+#. ai-translated; needs-native-review
+msgid "Search spaces..."
+msgstr "ابحث في المساحات..."
+
+#. ai-translated; needs-native-review
+msgid "Secrets"
+msgstr "الأسرار"
+
+#. ai-translated; needs-native-review
+msgid "Secrets updated"
+msgstr "تم تحديث الأسرار"
+
+#. ai-translated; needs-native-review
+msgid "See on website"
+msgstr "عرض على الموقع"
+
+#. ai-translated; needs-native-review
+msgid "Select a page"
+msgstr "اختر صفحة"
+
+#. ai-translated; needs-native-review
+msgid "Select an account or organization"
+msgstr "اختر حسابا أو مؤسسة"
+
+#. ai-translated; needs-native-review
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. ai-translated; needs-native-review
+msgid "Show a feedback widget on every wiki page to collect ratings and comments"
+msgstr "أظهر أداة ملاحظات في كل صفحة ويكي لجمع التقييمات والتعليقات"
+
+#. ai-translated; needs-native-review
+msgid "Show a feedback widget on wiki pages to collect user reactions"
+msgstr "أظهر أداة ملاحظات في صفحات الويكي لجمع تفاعلات المستخدمين"
+
+#. ai-translated; needs-native-review
+msgid "Show an auto-generated table of contents on wiki pages"
+msgstr "أظهر جدول محتويات مُنشأ تلقائيا في صفحات الويكي"
+
+#. ai-translated; needs-native-review
+msgid "Social Preview"
+msgstr "معاينة وسائل التواصل"
+
+#. ai-translated; needs-native-review
+msgid "Space"
+msgstr "مساحة"
+
+#. ai-translated; needs-native-review
+msgid "Space Name"
+msgstr "اسم المساحة"
+
+#. ai-translated; needs-native-review
+msgid "Spaces"
+msgstr "المساحات"
+
+#. ai-translated; needs-native-review
+msgid "Start Cloning"
+msgstr "بدء الاستنساخ"
+
+#. ai-translated; needs-native-review
+msgid "Starting clone..."
+msgstr "جارٍ بدء الاستنساخ..."
+
+#. ai-translated; needs-native-review
+msgid "Status"
+msgstr "الحالة"
+
+#. ai-translated; needs-native-review
+msgid "Stored secrets are never shown. Leave a field blank to keep its current value."
+msgstr "لا تُعرض الأسرار المخزّنة أبدا. اترك الحقل فارغا للإبقاء على قيمته الحالية."
+
+#. ai-translated; needs-native-review
+msgid "Submit"
+msgstr "إرسال"
+
+#. ai-translated; needs-native-review
+msgid "Submit for Review"
+msgstr "إرسال للمراجعة"
+
+#. ai-translated; needs-native-review
+msgid "Sync History"
+msgstr "سجل المزامنة"
+
+#. ai-translated; needs-native-review
+msgid "Sync failed"
+msgstr "فشلت المزامنة"
+
+#. ai-translated; needs-native-review
+msgid "Sync failed — edit again or delete to recover"
+msgstr "فشلت المزامنة — عدّل مرة أخرى أو احذف للاسترداد"
+
+#. ai-translated; needs-native-review
+msgid "Sync in progress"
+msgstr "المزامنة قيد التقدم"
+
+#. ai-translated; needs-native-review
+msgid "Sync now"
+msgstr "زامن الآن"
+
+#. ai-translated; needs-native-review
+msgid "Sync started — pulling the latest from GitHub"
+msgstr "بدأت المزامنة — جارٍ جلب الأحدث من GitHub"
+
+#. ai-translated; needs-native-review
+msgid "Synced from GitHub"
+msgstr "تمت المزامنة من GitHub"
+
+#. ai-translated; needs-native-review
+msgid "Synced from GitHub?"
+msgstr "تمت المزامنة من GitHub؟"
+
+#. ai-translated; needs-native-review
+msgid "Synced spaces are read-only, so contributions are always off."
+msgstr "المساحات المُزامَنة للقراءة فقط، لذا تكون المساهمات معطّلة دائما."
+
+#. ai-translated; needs-native-review
+msgid "Syncing…"
+msgstr "جارٍ المزامنة…"
+
+#. ai-translated; needs-native-review
+msgid "The GitHub App is not installed on any account yet. Install it on the account and repositories you want to sync."
+msgstr "لم يُثبَّت تطبيق GitHub على أي حساب بعد. ثبّته على الحساب والمستودعات التي تريد مزامنتها."
+
+#. ai-translated; needs-native-review
+msgid "The URL path for this wiki space (e.g., /my-wiki-space)"
+msgstr "مسار الرابط لمساحة الويكي هذه (مثال، /my-wiki-space)"
+
+#. ai-translated; needs-native-review
+msgid "The following documents have conflicting changes. Choose which version to keep for each conflict."
+msgstr "تحتوي المستندات التالية على تغييرات متعارضة. اختر أي إصدار تريد الإبقاء عليه لكل تعارض."
+
+#. ai-translated; needs-native-review
+msgid "There are no change requests waiting for review."
+msgstr "لا توجد طلبات تغيير في انتظار المراجعة."
+
+#. ai-translated; needs-native-review
+msgid "There are no changes to submit for review."
+msgstr "لا توجد تغييرات لإرسالها للمراجعة."
+
+#. ai-translated; needs-native-review
+msgid "This Wiki Space has no root group. Migrate to Version 3 first."
+msgstr "مساحة الويكي هذه ليس لها مجموعة جذر. قم بالترحيل إلى الإصدار 3 أولا."
+
+#. ai-translated; needs-native-review
+msgid "This Wiki Space is not git-synced."
+msgstr "مساحة الويكي هذه غير مُزامَنة عبر git."
+
+#. ai-translated; needs-native-review
+msgid "This change request is {0} and cannot be changed."
+msgstr "طلب التغيير هذا {0} ولا يمكن تغييره."
+
+#. ai-translated; needs-native-review
+msgid "This change request is {0} and is locked for editing."
+msgstr "طلب التغيير هذا {0} ومقفل للتعديل."
+
+#. ai-translated; needs-native-review
+msgid "This change request was rejected and will not be merged"
+msgstr "تم رفض طلب التغيير هذا ولن يتم دمجه"
+
+#. ai-translated; needs-native-review
+msgid "This draft has changed elsewhere. Reload latest."
+msgstr "تغيّرت هذه المسودة في مكان آخر. أعد تحميل الأحدث."
+
+#. ai-translated; needs-native-review
+msgid "This group contains"
+msgstr "تحتوي هذه المجموعة على"
+
+#. ai-translated; needs-native-review
+msgid "This is a draft group."
+msgstr "هذه مجموعة مسودة."
+
+#. ai-translated; needs-native-review
+msgid "This wiki space is not accepting contributions."
+msgstr "مساحة الويكي هذه لا تقبل المساهمات."
+
+#. ai-translated; needs-native-review
+msgid "This wiki space is synced from GitHub and is read-only."
+msgstr "مساحة الويكي هذه مُزامَنة من GitHub وللقراءة فقط."
+
+#. ai-translated; needs-native-review
+msgid "This will approve the change request and immediately merge it into the live wiki. This cannot be undone. Are you sure?"
+msgstr "سيؤدي هذا إلى الموافقة على طلب التغيير ودمجه فورا في الويكي المباشر. لا يمكن التراجع عن هذا. هل أنت متأكد؟"
+
+#. ai-translated; needs-native-review
+msgid "This will sync the sidebar into tree-based Wiki Documents. Continue?"
+msgstr "سيؤدي هذا إلى مزامنة الشريط الجانبي إلى مستندات ويكي شجرية. هل تريد المتابعة؟"
+
+#. ai-translated; needs-native-review
+msgid "Title"
+msgstr "العنوان"
+
+#. ai-translated; needs-native-review
+msgid "Title is required"
+msgstr "العنوان مطلوب"
+
+#. ai-translated; needs-native-review
+msgid "Toggle Theme"
+msgstr "تبديل السمة"
+
+#. ai-translated; needs-native-review
+msgid "Type to search documentation"
+msgstr "اكتب للبحث في المستندات"
+
+#. ai-translated; needs-native-review
+msgid "URL"
+msgstr "الرابط"
+
+#. ai-translated; needs-native-review
+msgid "URL is required"
+msgstr "الرابط مطلوب"
+
+#. ai-translated; needs-native-review
+msgid "Unknown operation type: {0}"
+msgstr "نوع عملية غير معروف: {0}"
+
+#. ai-translated; needs-native-review
+msgid "Unpublish"
+msgstr "إلغاء النشر"
+
+#. ai-translated; needs-native-review
+msgid "Unpublished"
+msgstr "غير منشور"
+
+#. ai-translated; needs-native-review
+msgid "Unsaved changes"
+msgstr "تغييرات غير محفوظة"
+
+#. ai-translated; needs-native-review
+msgid "Untitled"
+msgstr "بدون عنوان"
+
+#. ai-translated; needs-native-review
+msgid "Update"
+msgstr "تحديث"
+
+#. ai-translated; needs-native-review
+msgid "Update Routes"
+msgstr "تحديث المسارات"
+
+#. ai-translated; needs-native-review
+msgid "Update Wiki Space Routes"
+msgstr "تحديث مسارات مساحة الويكي"
+
+#. ai-translated; needs-native-review
+msgid "Updating routes..."
+msgstr "جارٍ تحديث المسارات..."
+
+#. ai-translated; needs-native-review
+msgid "Upload image"
+msgstr "رفع صورة"
+
+#. ai-translated; needs-native-review
+msgid "Uploading..."
+msgstr "جارٍ الرفع..."
+
+#. ai-translated; needs-native-review
+msgid "View"
+msgstr "عرض"
+
+#. ai-translated; needs-native-review
+msgid "View Page"
+msgstr "عرض الصفحة"
+
+#. ai-translated; needs-native-review
+msgid "View Space"
+msgstr "عرض المساحة"
+
+#. ai-translated; needs-native-review
+msgid "View changes ({0})"
+msgstr "عرض التغييرات ({0})"
+
+#. ai-translated; needs-native-review
+msgid "View commit on GitHub"
+msgstr "عرض الإيداع على GitHub"
+
+#. ai-translated; needs-native-review
+msgid "View in Desk"
+msgstr "عرض في Desk"
+
+#. ai-translated; needs-native-review
+msgid "Wait for pending changes to sync before merging"
+msgstr "انتظر مزامنة التغييرات المعلّقة قبل الدمج"
+
+#. ai-translated; needs-native-review
+msgid "Wait for pending changes to sync before submitting"
+msgstr "انتظر مزامنة التغييرات المعلّقة قبل الإرسال"
+
+#. ai-translated; needs-native-review
+msgid "Wait for pending changes to sync before {0}"
+msgstr "انتظر مزامنة التغييرات المعلّقة قبل {0}"
+
+#. ai-translated; needs-native-review
+msgid "Warning"
+msgstr "تحذير"
+
+#. ai-translated; needs-native-review
+msgid "Webhook"
+msgstr "ويب هوك"
+
+#. ai-translated; needs-native-review
+msgid "Webhook Secret"
+msgstr "سر الويب هوك"
+
+#. ai-translated; needs-native-review
+msgid "Webhook URL copied"
+msgstr "تم نسخ رابط الويب هوك"
+
+#. ai-translated; needs-native-review
+msgid "Wiki"
+msgstr "ويكي"
+
+#. ai-translated; needs-native-review
+msgid "Wiki Document"
+msgstr "مستند ويكي"
+
+#. ai-translated; needs-native-review
+msgid "Wiki Settings"
+msgstr "إعدادات ويكي"
+
+#. ai-translated; needs-native-review
+msgid "Wiki Space"
+msgstr "مساحة ويكي"
+
+#. ai-translated; needs-native-review
+msgid "Wiki Space \"{0}\" created successfully."
+msgstr "تم إنشاء مساحة ويكي \"{0}\" بنجاح."
+
+#. ai-translated; needs-native-review
+msgid "Wiki Spaces"
+msgstr "مساحات ويكي"
+
+#. ai-translated; needs-native-review
+msgid "Will be deleted"
+msgstr "سيتم حذفه"
+
+#. ai-translated; needs-native-review
+msgid "Withdraw"
+msgstr "سحب"
+
+#. ai-translated; needs-native-review
+msgid "You are not permitted to configure the GitHub App."
+msgstr "غير مسموح لك بضبط تطبيق GitHub."
+
+#. ai-translated; needs-native-review
+msgid "You do not have access to this wiki space."
+msgstr "ليس لديك وصول إلى مساحة الويكي هذه."
+
+#. ai-translated; needs-native-review
+msgid "You do not have permission to merge change requests in this space."
+msgstr "ليس لديك صلاحية دمج طلبات التغيير في هذه المساحة."
+
+#. ai-translated; needs-native-review
+msgid "You do not have permission to merge in this space."
+msgstr "ليس لديك صلاحية الدمج في هذه المساحة."
+
+#. ai-translated; needs-native-review
+msgid "You do not have permission to reorder this document"
+msgstr "ليس لديك صلاحية إعادة ترتيب هذا المستند"
+
+#. ai-translated; needs-native-review
+msgid "You do not have permission to resolve conflicts in this space."
+msgstr "ليس لديك صلاحية حل التعارضات في هذه المساحة."
+
+#. ai-translated; needs-native-review
+msgid "You do not have permission to review change requests in this space."
+msgstr "ليس لديك صلاحية مراجعة طلبات التغيير في هذه المساحة."
+
+#. ai-translated; needs-native-review
+msgid "You do not have permission to view merge conflicts in this space."
+msgstr "ليس لديك صلاحية عرض تعارضات الدمج في هذه المساحة."
+
+#. ai-translated; needs-native-review
+msgid "You don't have permission to access the Wiki."
+msgstr "ليس لديك صلاحية الوصول إلى الويكي."
+
+#. ai-translated; needs-native-review
+msgid "You don't have permission to delete child document: {0}"
+msgstr "ليس لديك صلاحية حذف المستند الفرعي: {0}"
+
+#. ai-translated; needs-native-review
+msgid "You don't have permission to delete this document"
+msgstr "ليس لديك صلاحية حذف هذا المستند"
+
+#. ai-translated; needs-native-review
+msgid "You have not created any change requests yet. Edit a wiki page to get started."
+msgstr "لم تنشئ أي طلبات تغيير بعد. عدّل صفحة ويكي للبدء."
+
+#. ai-translated; needs-native-review
+msgid "You have {0} pending {1}."
+msgstr "لديك {0} {1} معلّقة."
+
+#. ai-translated; needs-native-review
+msgid "Your change request is being reviewed"
+msgstr "طلب التغيير الخاص بك قيد المراجعة"
+
+#. ai-translated; needs-native-review
+msgid "Your change request “{0}” was approved."
+msgstr "تمت الموافقة على طلب التغيير الخاص بك “{0}”."
+
+#. ai-translated; needs-native-review
+msgid "Your change request “{0}” was merged."
+msgstr "تم دمج طلب التغيير الخاص بك “{0}”."
+
+#. ai-translated; needs-native-review
+msgid "Your change request “{0}” was rejected."
+msgstr "تم رفض طلب التغيير الخاص بك “{0}”."
+
+#. ai-translated; needs-native-review
+msgid "Your changes are saved as a draft change request"
+msgstr "تُحفظ تغييراتك كطلب تغيير مسودة"
+
+#. ai-translated; needs-native-review
+msgid "Your changes have been merged"
+msgstr "تم دمج تغييراتك"
+
+#. ai-translated; needs-native-review
+msgid "base_version must be an integer"
+msgstr "يجب أن يكون base_version عددا صحيحا"
+
+#. ai-translated; needs-native-review
+msgid "by"
+msgstr "بواسطة"
+
+#. ai-translated; needs-native-review
+msgid "change"
+msgstr "تغيير"
+
+#. ai-translated; needs-native-review
+msgid "changes"
+msgstr "تغييرات"
+
+#. ai-translated; needs-native-review
+msgid "child document"
+msgstr "مستند فرعي"
+
+#. ai-translated; needs-native-review
+msgid "child documents"
+msgstr "مستندات فرعية"
+
+#. ai-translated; needs-native-review
+msgid "create_node operation requires temp_key"
+msgstr "عملية create_node تتطلب temp_key"
+
+#. ai-translated; needs-native-review
+msgid "create_node operation requires title"
+msgstr "عملية create_node تتطلب title"
+
+#. ai-translated; needs-native-review
+msgid "delete_node operation requires doc_key"
+msgstr "عملية delete_node تتطلب doc_key"
+
+msgid "docs"
+msgstr ""
+
+#. ai-translated; needs-native-review
+msgid "group"
+msgstr "مجموعة"
+
+msgid "https://example.com"
+msgstr ""
+
+msgid "main"
+msgstr ""
+
+#. ai-translated; needs-native-review
+msgid "merging"
+msgstr "الدمج"
+
+#. ai-translated; needs-native-review
+msgid "move_node operation requires doc_key"
+msgstr "عملية move_node تتطلب doc_key"
+
+msgid "my-wiki-space"
+msgstr ""
+
+#. ai-translated; needs-native-review
+msgid "operations must be a non-empty list"
+msgstr "يجب أن تكون operations قائمة غير فارغة"
+
+#. ai-translated; needs-native-review
+msgid "page"
+msgstr "صفحة"
+
+msgid "page-route"
+msgstr ""
+
+#. ai-translated; needs-native-review
+msgid "resolved"
+msgstr "تم الحل"
+
+#. ai-translated; needs-native-review
+msgid "results"
+msgstr "نتائج"
+
+#. ai-translated; needs-native-review
+msgid "submitting"
+msgstr "الإرسال"
+
+#. ai-translated; needs-native-review
+msgid "that will also be deleted."
+msgstr "سيتم حذفها أيضا."
+
+#. ai-translated; needs-native-review
+msgid "to navigate"
+msgstr "للتنقل"
+
+#. ai-translated; needs-native-review
+msgid "to select"
+msgstr "للاختيار"
+
+#. ai-translated; needs-native-review
+msgid "update_content operation requires content"
+msgstr "عملية update_content تتطلب content"
+
+#. ai-translated; needs-native-review
+msgid "update_content operation requires doc_key"
+msgstr "عملية update_content تتطلب doc_key"
+
+#. ai-translated; needs-native-review
+msgid "update_node operation requires doc_key"
+msgstr "عملية update_node تتطلب doc_key"
+
+#. ai-translated; needs-native-review
+msgid "{0} conflict(s) still unresolved."
+msgstr "{0} تعارض لا يزال دون حل."
+
+#. ai-translated; needs-native-review
+msgid "{0} documents updated successfully"
+msgstr "تم تحديث {0} مستند بنجاح"
+
+#. ai-translated; needs-native-review
+msgid "{0} must be a JSON object."
+msgstr "يجب أن يكون {0} كائن JSON."
+
+#. ai-translated; needs-native-review
+msgid "{0} new conflict(s) detected during merge retry."
+msgstr "تم اكتشاف {0} تعارض جديد أثناء إعادة محاولة الدمج."
+
+msgid "{0} — {1}"
+msgstr ""
