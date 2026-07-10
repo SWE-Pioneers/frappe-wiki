@@ -270,12 +270,15 @@ class WikiDocument(NestedSet):
 		write/merge access (managers always see Edit even with contributions off).
 		"""
 		from wiki.permissions import _space_accepts_contributions, can_write_space
+		from wiki.wiki.git_sync import build_github_edit_url
 
 		# Git-synced pages are edited on GitHub (the button links straight there),
 		# so wiki-side roles don't apply — but folder-only groups have no source
 		# file to edit, hence no button.
 		if wiki_space_doc.git_synced:
-			return bool(self.get_edit_link())
+			return bool(
+				build_github_edit_url(wiki_space_doc.repo_full_name, wiki_space_doc.branch, self.source_path)
+			)
 
 		# Mirror the backend's contribution gate exactly (it treats a missing/NULL
 		# flag as enabled) so the button and the CR endpoints never disagree.
