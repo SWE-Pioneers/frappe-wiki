@@ -2,7 +2,7 @@
 	<div class="flex h-[80vh] max-h-[680px] overflow-hidden">
 		<!-- Vertical navigation -->
 		<div
-			class="flex w-52 shrink-0 flex-col gap-4 border-r border-outline-gray-2 bg-surface-gray-1 p-3"
+			class="flex w-52 shrink-0 flex-col gap-4 border-e border-outline-gray-2 bg-surface-gray-1 p-3"
 		>
 			<span class="px-2 pt-1 text-lg font-semibold text-ink-gray-9">
 				{{ __('Settings') }}

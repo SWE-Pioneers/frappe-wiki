@@ -62,7 +62,7 @@
 				<div
 					v-for="i in 4"
 					:key="'nested-' + i"
-					class="flex items-center gap-2 px-2 py-1.5 rounded ml-6"
+					class="flex items-center gap-2 px-2 py-1.5 rounded ms-6"
 				>
 					<div class="size-4 rounded bg-surface-gray-3 shrink-0" />
 					<div

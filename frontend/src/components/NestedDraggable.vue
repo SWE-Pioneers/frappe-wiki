@@ -18,9 +18,9 @@
         <template #item="{ element }">
             <div class="draggable-item">
                 <div
-                    class="flex items-center justify-between pr-2 py-1.5 hover:bg-surface-gray-2 group border-b border-outline-gray-1"
+                    class="flex items-center justify-between pe-2 py-1.5 hover:bg-surface-gray-2 group border-b border-outline-gray-1"
                     :class="getRowClasses(element)"
-                    :style="{ paddingLeft: `${level * 12 + 8}px` }"
+                    :style="{ paddingInlineStart: `${level * 12 + 8}px` }"
                     @click="handleRowClick(element)"
                 >
                     <div class="flex items-center gap-1.5 flex-1 min-w-0">
@@ -117,7 +117,7 @@
                     <div
                         v-if="!readonly && (!element.children || element.children.length === 0)"
                         class="flex items-center gap-2 py-2 text-ink-gray-5"
-                        :style="{ paddingLeft: `${level * 12 + 60}px` }"
+                        :style="{ paddingInlineStart: `${level * 12 + 60}px` }"
                     >
                         <button
                             class="flex items-center gap-1.5 text-xs hover:text-ink-gray-7 hover:bg-surface-gray-2 px-2 py-1 rounded transition-colors"
