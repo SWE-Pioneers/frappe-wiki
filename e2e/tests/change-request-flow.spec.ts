@@ -1,9 +1,24 @@
 import { type Page, expect, test } from '@playwright/test';
 import { callMethod, getList } from '../helpers/frappe';
+import {
+	APP_BASE,
+	CHANGE_REQUEST_URL_RE,
+	SPACE_URL_RE,
+	appUrl,
+} from '../helpers/routes';
+import { clickSidebarAddOption, openNewPageDialog } from '../helpers/wiki';
 
 interface WikiDocumentRoute {
 	route: string;
 	doc_key: string;
+}
+
+declare global {
+	interface Window {
+		// Set by the merge-UX test's DOM watcher (see below).
+		__mergeUx: { treeBlanked: boolean; sawIntermediateState: boolean };
+		__mergeUxStop?: () => void;
+	}
 }
 
 const CR_METHOD =
@@ -36,7 +51,7 @@ async function clickReviewMenuItem(page: Page, name: string) {
  * caller needs to navigate back to the space and address the page.
  */
 async function createSpaceWithDraftPage(page: Page, label: string) {
-	await page.goto('/wiki/spaces');
+	await page.goto(appUrl('spaces'));
 	await page.waitForLoadState('networkidle');
 
 	await page.getByRole('button', { name: 'New Space' }).click();
@@ -56,18 +71,10 @@ async function createSpaceWithDraftPage(page: Page, label: string) {
 		.getByRole('button', { name: 'Create' })
 		.click();
 	await page.waitForLoadState('networkidle');
-	await expect(page).toHaveURL(/\/wiki\/spaces\//);
+	await expect(page).toHaveURL(SPACE_URL_RE);
 	const spaceUrl = page.url();
 
-	const createFirstPage = page.getByRole('button', {
-		name: 'Create First Page',
-	});
-	const newPageButton = page.getByRole('button', { name: 'New Page' });
-	if (await createFirstPage.isVisible({ timeout: 2000 }).catch(() => false)) {
-		await createFirstPage.click();
-	} else {
-		await newPageButton.click();
-	}
+	await openNewPageDialog(page);
 	await page.getByLabel('Title').fill(pageTitle);
 	await page.getByRole('dialog').getByRole('button', { name: 'Save' }).click();
 	await page.waitForTimeout(500);
@@ -100,7 +107,7 @@ async function submitForReviewFromEditor(page: Page) {
 		.getByRole('dialog')
 		.getByRole('button', { name: 'Submit', exact: true })
 		.click();
-	await expect(page).toHaveURL(/\/wiki\/change-requests\//, {
+	await expect(page).toHaveURL(CHANGE_REQUEST_URL_RE, {
 		timeout: 10000,
 	});
 	return decodeURIComponent(page.url().split('/').pop() as string);
@@ -111,7 +118,7 @@ test.describe('Change Request Flow', () => {
 		page,
 		request,
 	}) => {
-		await page.goto('/wiki/spaces');
+		await page.goto(appUrl('spaces'));
 		await page.waitForLoadState('networkidle');
 
 		// Create a new space
@@ -133,21 +140,13 @@ test.describe('Change Request Flow', () => {
 			.getByRole('button', { name: 'Create' })
 			.click();
 		await page.waitForLoadState('networkidle');
-		await expect(page).toHaveURL(/\/wiki\/spaces\//);
+		await expect(page).toHaveURL(SPACE_URL_RE);
 
 		const spaceUrl = page.url();
 
 		// Create a new page draft
-		const createFirstPage = page.getByRole('button', {
-			name: 'Create First Page',
-		});
-		const newPageButton = page.getByRole('button', { name: 'New Page' });
 
-		if (await createFirstPage.isVisible({ timeout: 2000 }).catch(() => false)) {
-			await createFirstPage.click();
-		} else {
-			await newPageButton.click();
-		}
+		await openNewPageDialog(page);
 
 		await page.getByLabel('Title').fill(pageTitle);
 		await page
@@ -182,7 +181,7 @@ test.describe('Change Request Flow', () => {
 		// Submit for review and merge
 		await page.getByRole('button', { name: 'Submit for Review' }).click();
 		await page.getByRole('button', { name: 'Submit' }).click();
-		await expect(page).toHaveURL(/\/wiki\/change-requests\//, {
+		await expect(page).toHaveURL(CHANGE_REQUEST_URL_RE, {
 			timeout: 10000,
 		});
 
@@ -222,7 +221,7 @@ test.describe('Change Request Flow', () => {
 
 		await page.getByRole('button', { name: 'Submit for Review' }).click();
 		await page.getByRole('button', { name: 'Submit' }).click();
-		await expect(page).toHaveURL(/\/wiki\/change-requests\//, {
+		await expect(page).toHaveURL(CHANGE_REQUEST_URL_RE, {
 			timeout: 10000,
 		});
 
@@ -251,7 +250,7 @@ test.describe('Change Request Flow', () => {
 		page,
 		request,
 	}) => {
-		await page.goto('/wiki/spaces');
+		await page.goto(appUrl('spaces'));
 		await page.waitForLoadState('networkidle');
 
 		// Create a new space
@@ -269,13 +268,13 @@ test.describe('Change Request Flow', () => {
 			.getByRole('button', { name: 'Create' })
 			.click();
 		await page.waitForLoadState('networkidle');
-		await expect(page).toHaveURL(/\/wiki\/spaces\//);
+		await expect(page).toHaveURL(SPACE_URL_RE);
 
 		const spaceUrl = page.url();
-		const spaceId = spaceUrl.split('/wiki/spaces/')[1];
+		const spaceId = spaceUrl.split(`${appUrl('spaces')}/`)[1];
 
 		const createGroup = async (title: string) => {
-			await page.locator('button[title="New Group"]').click();
+			await clickSidebarAddOption(page, 'New Group');
 			await page.getByRole('dialog').getByLabel('Title').fill(title);
 			await page
 				.getByRole('dialog')
@@ -288,12 +287,12 @@ test.describe('Change Request Flow', () => {
 
 		const addPageToGroup = async (groupTitle: string, pageTitle: string) => {
 			const groupItem = page
-				.locator('aside .draggable-item', { hasText: groupTitle })
+				.locator('aside [role="treeitem"]', { hasText: groupTitle })
 				.first();
 			await groupItem.hover();
 			// Click the three-dot menu button (in the row, not in nested content)
 			await groupItem.locator('> div').first().locator('button').last().click();
-			await page.getByRole('menuitem', { name: 'Add Page' }).click();
+			await page.getByRole('menuitem', { name: 'New Page' }).click();
 			await page.getByRole('dialog').getByLabel('Title').fill(pageTitle);
 			await page
 				.getByRole('dialog')
@@ -321,7 +320,7 @@ test.describe('Change Request Flow', () => {
 			await callMethod(request, `${CR_METHOD}.submit_change_request`, {
 				name: draftChangeRequest.name,
 			});
-			return `/wiki/change-requests/${draftChangeRequest.name}`;
+			return appUrl('change-requests', draftChangeRequest.name);
 		};
 
 		// Approve via API (the two-person split), then exercise the plain Merge
@@ -350,7 +349,7 @@ test.describe('Change Request Flow', () => {
 		const cr1Url = await submitChangeRequestForSpace();
 
 		// Change request 2 (created after CR1 is submitted)
-		await page.goto('/wiki/spaces');
+		await page.goto(appUrl('spaces'));
 		await page.waitForLoadState('networkidle');
 		await page.getByText(spaceName, { exact: true }).click();
 		await page.waitForLoadState('networkidle');
@@ -408,7 +407,7 @@ test.describe('Change Request Flow', () => {
 		page,
 		request,
 	}) => {
-		await page.goto('/wiki/spaces');
+		await page.goto(appUrl('spaces'));
 		await page.waitForLoadState('networkidle');
 
 		const timestamp = Date.now();
@@ -424,9 +423,9 @@ test.describe('Change Request Flow', () => {
 			.getByRole('button', { name: 'Create' })
 			.click();
 		await page.waitForLoadState('networkidle');
-		await expect(page).toHaveURL(/\/wiki\/spaces\//);
+		await expect(page).toHaveURL(SPACE_URL_RE);
 
-		const spaceId = page.url().split('/wiki/spaces/')[1];
+		const spaceId = page.url().split(`${appUrl('spaces')}/`)[1];
 
 		const groupTitle = `Reorder Group ${timestamp}`;
 
@@ -500,7 +499,7 @@ test.describe('Change Request Flow', () => {
 			return postData.includes(spaceId);
 		});
 
-		await page.goto(`/wiki/spaces/${spaceId}`);
+		await page.goto(appUrl('spaces', spaceId));
 		await page.waitForLoadState('networkidle');
 
 		const draftResponse = await draftResponsePromise;
@@ -582,7 +581,7 @@ test.describe('Change Request Flow', () => {
 
 		const movedTitle = pageTitles[1];
 		const movedRow = page
-			.locator('aside .draggable-item > div.flex')
+			.locator('aside [data-slot="row"]')
 			.filter({ has: page.getByText(movedTitle, { exact: true }) })
 			.first();
 		await expect(
@@ -596,7 +595,7 @@ test.describe('Change Request Flow', () => {
 		await callMethod(request, `${CR_METHOD}.submit_change_request`, {
 			name: draftChangeRequest.name,
 		});
-		await page.goto(`/wiki/change-requests/${draftChangeRequest.name}`);
+		await page.goto(appUrl('change-requests', draftChangeRequest.name));
 		await page.waitForLoadState('networkidle');
 
 		const changeCard = page
@@ -625,7 +624,7 @@ test.describe('Change Request Flow', () => {
 		page,
 		request,
 	}) => {
-		await page.goto('/wiki/spaces');
+		await page.goto(appUrl('spaces'));
 		await page.waitForLoadState('networkidle');
 
 		const timestamp = Date.now();
@@ -644,19 +643,11 @@ test.describe('Change Request Flow', () => {
 			.getByRole('button', { name: 'Create' })
 			.click();
 		await page.waitForLoadState('networkidle');
-		await expect(page).toHaveURL(/\/wiki\/spaces\//);
+		await expect(page).toHaveURL(SPACE_URL_RE);
 
 		// Create a new page draft
-		const createFirstPage = page.getByRole('button', {
-			name: 'Create First Page',
-		});
-		const newPageButton = page.getByRole('button', { name: 'New Page' });
 
-		if (await createFirstPage.isVisible({ timeout: 2000 }).catch(() => false)) {
-			await createFirstPage.click();
-		} else {
-			await newPageButton.click();
-		}
+		await openNewPageDialog(page);
 
 		await page.getByLabel('Title').fill(pageTitle);
 		await page
@@ -850,7 +841,7 @@ test.describe('Change Request Flow', () => {
 		await submitForReviewFromEditor(page);
 
 		// The manager inbox renders an Assign action on every in-review row.
-		await page.goto('/wiki/change-requests?tab=all');
+		await page.goto(appUrl('change-requests?tab=all'));
 		await page.waitForLoadState('networkidle');
 
 		const assignButton = page.getByRole('button', { name: 'Assign' }).first();
@@ -863,7 +854,9 @@ test.describe('Change Request Flow', () => {
 		await assignButton.click();
 
 		await expect(page.getByRole('dialog')).toBeVisible({ timeout: 5000 });
-		await expect(page).toHaveURL(/\/wiki\/change-requests(\?.*)?$/);
+		await expect(page).toHaveURL(
+			new RegExp(`${APP_BASE}/change-requests(\\?.*)?$`),
+		);
 	});
 
 	test('assigned-to-me tab lists CRs assigned to the current user', async ({
@@ -894,7 +887,7 @@ test.describe('Change Request Flow', () => {
 		// filter referenced a non-existent store property (userStore.user ->
 		// undefined), producing `%undefined%` which matched nothing. The CR we
 		// just assigned to ourselves must appear in this inbox.
-		await page.goto('/wiki/change-requests?tab=assigned');
+		await page.goto(appUrl('change-requests?tab=assigned'));
 		await page.waitForLoadState('networkidle');
 
 		await expect(page.getByText(cr.title, { exact: true })).toBeVisible({
@@ -924,7 +917,7 @@ test.describe('Change Request Flow', () => {
 			if (m.type() === 'error') collect(m.text());
 		});
 
-		await page.goto('/wiki/change-requests?tab=my');
+		await page.goto(appUrl('change-requests?tab=my'));
 		await page.waitForLoadState('networkidle');
 
 		// The draft must render as a row linking to its space (not the empty state
@@ -976,16 +969,66 @@ test.describe('Change Request Flow', () => {
 		const crName = await submitForReviewFromEditor(page);
 
 		// Enter the CR from a specific tab (not the default 'my').
-		await page.goto('/wiki/change-requests?tab=all');
+		await page.goto(appUrl('change-requests?tab=all'));
 		await page.waitForLoadState('networkidle');
 		await page.locator(`a[href*="${crName}"]`).first().click();
 		await expect(page).toHaveURL(
-			new RegExp(`/wiki/change-requests/${crName}$`),
+			new RegExp(`${APP_BASE}/change-requests/${crName}$`),
 		);
 
 		// Back from review lands on the originating tab, query preserved.
 		await page.getByRole('button', { name: 'Back', exact: true }).click();
-		await expect(page).toHaveURL(/\/wiki\/change-requests\?tab=all/);
+		await expect(page).toHaveURL(
+			new RegExp(`${APP_BASE}/change-requests\\?tab=all`),
+		);
+	});
+
+	test('merging from the editor keeps the tree up and the banner steady', async ({
+		page,
+	}) => {
+		const content = `Merge UX content ${Date.now()}`;
+		const { pageTitle } = await createSpaceWithDraftPage(page, 'CR Merge UX');
+		await setEditorContentAndSave(page, content);
+
+		const treeItem = page
+			.locator('aside')
+			.getByText(pageTitle, { exact: true });
+		await expect(treeItem).toBeVisible();
+
+		// Both regressions are transient, so a post-hoc assertion can't see them:
+		// watch the DOM for the whole merge and report what it ever showed.
+		await page.evaluate(() => {
+			const state = { treeBlanked: false, sawIntermediateState: false };
+			window.__mergeUx = state;
+			const sample = () => {
+				const aside = document.querySelector('aside');
+				if (aside && aside.querySelectorAll('[role="treeitem"]').length === 0) {
+					state.treeBlanked = true;
+				}
+				if (document.body.innerText.includes('Ready to merge')) {
+					state.sawIntermediateState = true;
+				}
+			};
+			const observer = new MutationObserver(sample);
+			observer.observe(document.body, { childList: true, subtree: true });
+			window.__mergeUxStop = () => observer.disconnect();
+			sample();
+		});
+
+		await page.getByRole('button', { name: 'Merge', exact: true }).click();
+		await expect(
+			page.locator('text=Change request merged').first(),
+		).toBeVisible({ timeout: 15000 });
+		// The rehydrate outlives the toast; let it finish before reading.
+		await page.waitForLoadState('networkidle');
+
+		const observed = await page.evaluate(() => {
+			window.__mergeUxStop?.();
+			return window.__mergeUx;
+		});
+		expect(observed.treeBlanked).toBe(false);
+		expect(observed.sawIntermediateState).toBe(false);
+		await expect(treeItem).toBeVisible();
 	});
 
 	test('author can withdraw an in-review CR back to Draft from the menu', async ({

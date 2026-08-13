@@ -1,18 +1,26 @@
 import { useStorage } from '@vueuse/core';
 import { computed } from 'vue';
-import LucideMoon from '~icons/lucide/moon';
-import LucideSun from '~icons/lucide/sun';
 
 // Module-level so desktop Sidebar and mobile top nav share one theme value.
 const userTheme = useStorage('wiki-theme', 'dark');
 
+// Suppress transitions for the swap itself: without this, every element with a
+// colour transition animates independently and the page flashes on its way to
+// the new theme. Two rAFs so the class survives the style + paint of the swap.
 function applyTheme(theme) {
-	document.documentElement.setAttribute('data-theme', theme);
+	const root = document.documentElement;
+	root.classList.add('no-transition');
+	root.setAttribute('data-theme', theme);
+	requestAnimationFrame(() => {
+		requestAnimationFrame(() => {
+			root.classList.remove('no-transition');
+		});
+	});
 }
 
 export function useTheme() {
 	const themeIcon = computed(() =>
-		userTheme.value === 'dark' ? LucideSun : LucideMoon,
+		userTheme.value === 'dark' ? 'lucide-sun' : 'lucide-moon',
 	);
 
 	function toggleTheme() {
