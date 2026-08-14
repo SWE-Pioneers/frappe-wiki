@@ -4,7 +4,7 @@
 	<aside
 		v-if="variant === 'rail'"
 		ref="rootRef"
-		class="w-[220px] shrink-0 py-6 pr-6"
+		class="w-[220px] shrink-0 py-6 pe-6"
 		data-testid="editor-toc-rail"
 	>
 		<nav
@@ -13,7 +13,7 @@
 			:style="{ top: `${railTop}px`, maxHeight: `calc(100vh - ${railTop}px - 4rem)` }"
 		>
 			<!-- Transparent border keeps the label on the same left edge as the links. -->
-			<span class="whitespace-nowrap border-l border-transparent pl-4 pb-1 font-medium text-ink-gray-8">
+			<span class="whitespace-nowrap border-l border-transparent ps-4 pb-1 font-medium text-ink-gray-8">
 				{{ __('On this page') }}
 			</span>
 			<button
@@ -21,9 +21,9 @@
 				:key="entry.pos"
 				type="button"
 				data-testid="editor-toc-link"
-				class="truncate border-l py-1 text-left"
+				class="truncate border-l py-1 text-start"
 				:class="[
-					entry.level >= 3 && hasH2 ? 'pl-7' : 'pl-4',
+					entry.level >= 3 && hasH2 ? 'ps-7' : 'ps-4',
 					index === activeIndex
 						? 'border-outline-gray-4 text-ink-gray-9'
 						: 'border-outline-gray-2 text-ink-gray-6 hover:text-ink-gray-9',
@@ -74,7 +74,7 @@
 					:key="entry.pos"
 					type="button"
 					data-testid="editor-toc-link"
-					class="flex w-full items-center gap-2 py-2 pr-4 text-left text-sm"
+					class="flex w-full items-center gap-2 py-2 pe-4 text-start text-sm"
 					:class="index === activeIndex
 						? 'bg-surface-gray-2 font-medium text-ink-gray-9'
 						: 'text-ink-gray-6'"

@@ -9,7 +9,7 @@
 	>
 		<div class="flex items-center gap-1 min-w-0">
 			<Button
-				class="-ml-2"
+				class="-ms-2"
 				variant="ghost"
 				icon="arrow-left"
 				:title="__('Back to Spaces')"
