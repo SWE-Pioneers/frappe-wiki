@@ -12,7 +12,7 @@
 					</button>
 				</template>
 			</FormControl>
-			<Dropdown v-if="!readonly" class="ml-auto" :options="addOptionsWithTab">
+			<Dropdown v-if="!readonly" class="ms-auto" :options="addOptionsWithTab">
 				<Button :title="__('Add')" icon="plus" variant="subtle" />
 			</Dropdown>
 		</div>

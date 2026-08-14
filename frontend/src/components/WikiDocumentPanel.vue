@@ -95,7 +95,7 @@
 		<div v-else class="h-full flex flex-col">
 			<div class="flex min-h-12 shrink-0 items-center gap-2 border-b border-outline-gray-2 px-3 sm:px-5">
 				<Skeleton class="h-4 w-40 rounded" />
-				<div class="ml-auto flex shrink-0 items-center gap-2">
+				<div class="ms-auto flex shrink-0 items-center gap-2">
 					<Skeleton class="h-8 w-24 rounded" />
 					<Skeleton class="h-8 w-16 rounded" />
 					<Skeleton class="size-8 rounded" />

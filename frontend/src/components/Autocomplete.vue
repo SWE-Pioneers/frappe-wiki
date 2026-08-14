@@ -23,7 +23,7 @@
         :placeholder="placeholder"
         :disabled="disabled"
         autocomplete="off"
-        class="form-input w-full rounded bg-surface-gray-2 pr-8 text-base text-ink-gray-8 disabled:cursor-not-allowed disabled:opacity-60"
+        class="form-input w-full rounded bg-surface-gray-2 pe-8 text-base text-ink-gray-8 disabled:cursor-not-allowed disabled:opacity-60"
         @focus="open"
         @input="onInput"
         @keydown.down.prevent="move(1)"
@@ -53,7 +53,7 @@
             v-for="(opt, i) in displayedOptions"
             :key="opt.value"
             type="button"
-            class="flex w-full items-center px-3 py-1.5 text-left text-base text-ink-gray-8 hover:bg-surface-gray-2"
+            class="flex w-full items-center px-3 py-1.5 text-start text-base text-ink-gray-8 hover:bg-surface-gray-2"
             :class="{ 'bg-surface-gray-2': i === highlighted }"
             @mousedown.prevent="select(opt)"
             @mousemove="highlighted = i"
@@ -73,7 +73,7 @@
           <button
             v-else-if="hasMore"
             type="button"
-            class="w-full px-3 py-1.5 text-left text-p-sm text-ink-gray-6 hover:bg-surface-gray-2"
+            class="w-full px-3 py-1.5 text-start text-p-sm text-ink-gray-6 hover:bg-surface-gray-2"
             @mousedown.prevent="$emit('load-more')"
           >
             {{ __('Load more…') }}
