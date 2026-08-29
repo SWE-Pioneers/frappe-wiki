@@ -6,6 +6,7 @@ app_icon = "octicon octicon-file-directory"
 app_color = "grey"
 app_email = "developers@frappe.io"
 app_license = "MIT"
+required_apps = ["swe_platform"]
 
 add_to_apps_screen = [
 	{
